@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Juris Precedentes Helper",
+  "description": "Adiciona filtros de fontes e período quando a busca no Google contém 'precedentes sobre'.",
+  "version": "0.1.0",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.google.com/*",
+        "https://www.google.com.br/*",
+        "https://www.google.*/*"
+      ],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_end"
+    }
+  ]
+}
